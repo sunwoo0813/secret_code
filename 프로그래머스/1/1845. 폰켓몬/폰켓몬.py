@@ -3,3 +3,4 @@ def solution(nums):
         return len(nums)/2
     else:
         return len(set(nums))
+# return min(len(nums)/2, len(set(nums)))
