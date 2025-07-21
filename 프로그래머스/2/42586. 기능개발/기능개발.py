@@ -7,8 +7,11 @@ def solution(progresses, speeds):
     while queue:
         days = queue.popleft()
         cnt = 1
+        
         while queue and queue[0] <= days:
             cnt += 1
             queue.popleft()
+            
         answer.append(cnt)
+        
     return answer
